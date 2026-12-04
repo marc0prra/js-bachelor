@@ -13,5 +13,13 @@ Règles de gestion :
   9 : si l'api ne répond pas, un message clair sera affiché à la place des villes et le jeu sera réinitialisé
   10 : Charte graphique : noir et blanc  , police Inter, photos arrondis légèrement.
   11 : Si il n'y a pas d'image, on affichera le nom de la ville en texte alternatif 
+  12. plusieurs modes de jeu :
+    ville la plus grande en termes de nombre d’habitants
+    ville la plus grande en terme de superficie
+    ville la plus au nord des deux
+    ville la plus à l’ouest des deux
+    trouver le département / la région
+  13. Niveau de difficulté (sur la sélection des villes)
+  14. Permettre de filtrer uniquement sur un département
   
   
